@@ -1,24 +1,24 @@
 ﻿<h1 align="center">Ahmed Mohamed Al Farjani</h1>
 
 <p align="center">
-  <b>Electrical &amp; Electronic Engineer â€” Control Systems</b><br>
-  Industrial Automation Â· Electrical Maintenance Â· Applied Machine Learning
+  <b>Electrical &amp; Electronic Engineer / Control Systems</b><br>
+  Industrial Automation / Electrical Maintenance / Machine Learning
 </p>
 
 <p align="center">
-  <a href="mailto:ahmedalfarjani1998@gmail.com">ahmedalfarjani1998@gmail.com</a> Â·
-  <a href="https://wa.me/218934758359">WhatsApp</a> Â·
+  <a href="mailto:ahmedalfarjani1998@gmail.com">ahmedalfarjani1998@gmail.com</a> 
+  <a href="https://wa.me/218934758359">WhatsApp</a> ·
   Tripoli, Libya
 </p>
 
 ---
 
-I am an Electrical and Electronic Engineering graduate (Control Systems) from Tripoli University, working across industrial automation, electrical systems, and software. My work spans PLC- and ESP32-based control, VFDs, industrial networking, and Python/TensorFlow models for time-series forecasting. I focus on systems that hold up in the field, not just in a notebook.
+I am an Electrical and Electronic Engineering graduate (Control Systems) from Tripoli University, working across industrial automation, electrical systems, software My work spans PLC- and ESP32-based control, VFDs, industrial networking, and Python/TensorFlow models for time-series forecasting
 
 ## About Me
 
-- **BSc Electrical & Electronic Engineering â€” Control Systems**, Tripoli University (2024)
-- Most recently **Automation & Maintenance Engineer** at Nawar Food Industry (Oct 2025 â€“ Jul 2026)
+- BSc Electrical & Electronic Engineering " Control Systems ", Tripoli University (2024)
+- Most recently **Automation & Maintenance Engineer** at Nawar Food Industry (Oct 2025 to Jul 2026)
 - Hands-on with **PLC, ESP32, Arduino, VFDs (Danfoss, Yaskawa, INVT)**, electrical machines, instrumentation, and FCU systems
 - Building **deep learning models for time-series forecasting** with TensorFlow, scikit-learn, and Python
 - Building **private TypeScript and AI products**
@@ -108,9 +108,9 @@ I am an Electrical and Electronic Engineering graduate (Control Systems) from Tr
   </a>
 </p>
 
-**COâ‚‚ Emissions â€” Time-Series Forecasting** Â· `Python` `TensorFlow` `scikit-learn`
+**CO2 Emissions  Time-Series Forecasting**  `Python` `TensorFlow` `scikit-learn`
 
-A deep learning pipeline for forecasting COâ‚‚ indicators across Brazil, India, China, South Africa, the United States, the United Kingdom, the World, and the EU. It uses an 80/20 chronological split, per-region feature and target scaling, and a feed-forward Keras network (3 Ã— 100 ReLU units) trained per region, with MAPE used to evaluate fit and overfitting.
+A deep learning pipeline for forecasting CO2‚‚ indicators across Brazil, India, China, South Africa, the United States, the United Kingdom, the World, and the EU. It uses an 80/20 chronological split, per-region feature and target scaling, and a feed-forward Keras network (3 — 100 ReLU units) trained per region, with MAPE used to evaluate fit and overfitting.
 
 [View repository â†’](https://github.com/ahmedalfarjani/Deep-Learning-for-time-series-forecasting-on-Carbon-Dioxide)
 
@@ -120,7 +120,7 @@ A fork of the open-source inventory management system. The original project is m
 
 [Upstream project â†’](https://github.com/inventree/InvenTree)
 
-**Private repositories** Â· `TypeScript`
+**Private repositories** · `TypeScript`
 
 - `LibyanExits`
 - `LibyanExit`
@@ -142,9 +142,9 @@ Private product and AI projects. Source is not public.
 
 | Credential | Issuer | Year |
 |------------|--------|------|
-| BSc Electrical & Electronic Engineering â€” Control Systems | Tripoli University | 2024 |
-| Certificate â€” Central Air Conditioning | Libyan-Korean Center | Dec 2020 |
-| Certificate â€” Security Camera Systems | Oya Academy | Apr 2020 |
+| BSc Electrical & Electronic Engineering at Control Systems | Tripoli University | 2024 |
+| Certificate at Central Air Conditioning | Libyan-Korean Center | Dec 2020 |
+| Certificate at Security Camera Systems | Oya Academy | Apr 2020 |
 
 ## GitHub Milestones
 
