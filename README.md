@@ -13,7 +13,7 @@
 
 ---
 
-I am an Electrical and Electronic Engineering graduate (Control Systems) from Tripoli University, working across industrial automation, electrical systems, software My work spans PLC- and ESP32-based control, VFDs, industrial networking, and Python/TensorFlow models for time-series forecasting
+Electrical and Electronic Engineering Specialize (Control Systems) graduate from Tripoli University working across industrial automation electrical systems software My work spans PLC- and ESP32-based control, VFDs , industrial networking, and Python/TensorFlow models for time-series forecasting
 
 ## About Me
 
@@ -110,11 +110,11 @@ I am an Electrical and Electronic Engineering graduate (Control Systems) from Tr
 
 **CO2 Emissions  Time-Series Forecasting**  `Python` `TensorFlow` `scikit-learn`
 
-A deep learning pipeline for forecasting CO2‚‚ indicators across Brazil, India, China, South Africa, the United States, the United Kingdom, the World, and the EU. It uses an 80/20 chronological split, per-region feature and target scaling, and a feed-forward Keras network (3 — 100 ReLU units) trained per region, with MAPE used to evaluate fit and overfitting.
+A deep learning pipeline for forecasting CO2 indicators across Brazil, India, China, South Africa, the United States, the United Kingdom, the World, and the EU. It uses an 80/20 chronological split, per-region feature and target scaling and a feed-forward Keras network (3 — 100 ReLU units) trained per region, with MAPE used to evaluate fit and overfitting.
 
 [View repository â†’](https://github.com/ahmedalfarjani/Deep-Learning-for-time-series-forecasting-on-Carbon-Dioxide)
 
-**InvenTree (fork)** Â· `Python` `Django`
+**InvenTree (fork)** `Python` `Django`
 
 A fork of the open-source inventory management system. The original project is maintained by the InvenTree team.
 
@@ -132,11 +132,11 @@ Private product and AI projects. Source is not public.
 
 | Role | Organization | Period |
 |------|--------------|--------|
-| Automation & Maintenance Engineer | Nawar Food Industry | Oct 2025 â€“ Jul 2026 |
-| Customer Service Support | Almadar Aljadid | Jan 2025 â€“ Dec 2025 |
-| Technical Assistant (Part-time) | Aliairtiqa | Aug 2023 â€“ Sep 2023 |
-| Data Entry Operator / Sales Engineer (FCU Systems) | Jalid Al Abyad | Aug 2021 â€“ Apr 2022 |
-| FCU Systems Installation Technician | DAIKIN â€“ Al Khebra Group | Oct 2020 â€“ Nov 2020 |
+| Automation & Maintenance Engineer | Nawar Food Industry | Oct 2025 - Jul 2026 |
+| Customer Service Support | Almadar Aljadid | Jan 2025 - Dec 2025 |
+| Technical Assistant (Part-time) | Aliairtiqa | Aug 2023 - Sep 2023 |
+| Data Entry Operator / Sales Engineer (FCU Systems) | Jalid Al Abyad | Aug 2021 - Apr 2022 |
+| FCU Systems Installation Technician | DAIKIN â€“ Al Khebra Group | Oct 2020 - Nov 2020 |
 
 ## Education & Certifications
 
