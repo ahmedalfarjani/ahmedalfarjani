@@ -118,15 +118,15 @@ A deep learning pipeline for forecasting CO2 indicators across Brazil, India, Ch
 
 A fork of the open-source inventory management system. The original project is maintained by the InvenTree team.
 
-[Upstream project â†’](https://github.com/inventree/InvenTree)
+[Upstream project ](https://github.com/inventree/InvenTree)
 
 **Private repositories** · `TypeScript`
 
 - `LibyanExits`
-- `LibyanExit`
 - `dental-clinic-ai-receptionist`
+         
+  Private product and AI projects Source is not public
 
-Private product and AI projects. Source is not public.
 
 ## Experience
 
