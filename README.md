@@ -33,10 +33,10 @@ I am an Electrical and Electronic Engineering graduate (Control Systems) from Tr
   </picture>
 </p>
 
-**Software & Data:** Python Â· C++ Â· MATLAB/Simulink Â· Assembly Â· SQL (PostgreSQL) Â· Git  
-**Automation & Electrical:** ESP32 Â· Omron PLC Â· Arduino Â· VFDs (Danfoss, Yaskawa, INVT) Â· Electrical machines Â· Instrumentation Â· FCU systems  
-**Networking & IT:** Router and switch configuration Â· IP addressing Â· LAN setup and troubleshooting Â· VPS Â· CCNA/CCNP  
-**AI / Data:** Deep learning for time-series forecasting Â· Neural networks Â· LLMs
+**Software & Data:** Python , C++ , MATLAB/Simulink , Assembly , SQL (PostgreSQL) , Git  
+**Automation & Electrical:** ESP32 , Omron PLC , Arduino , VFDs (Danfoss, Yaskawa, INVT) , Electrical machines , Instrumentation , FCU systems  
+**Networking & IT:** Router and switch configuration , IP addressing , LAN setup and troubleshooting , VPS , CCNA/CCNP  
+**AI / Data:** Deep learning for time-series forecasting , Neural networks , LLMs
 
 ## GitHub Dashboard
 
