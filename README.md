@@ -17,7 +17,7 @@ Electrical and Electronic Engineering Specialize (Control Systems) graduate from
 
 ## About Me
 
-- BSc Electrical & Electronic Engineering " Control Systems ", Tripoli University (2024)
+- BSc Electrical & Electronic Engineering " Control Systems " Tripoli University (2024)
 - Most recently **Automation & Maintenance Engineer** at Nawar Food Industry (Oct 2025 to Jul 2026)
 - Hands-on with **PLC, ESP32, Arduino, VFDs (Danfoss, Yaskawa, INVT)**, electrical machines, instrumentation, and FCU systems
 - Building **deep learning models for time-series forecasting** with TensorFlow, scikit-learn, and Python
