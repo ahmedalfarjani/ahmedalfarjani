@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:ahmedalfarjani1998@gmail.com">ahmedalfarjani1998@gmail.com</a> 
-  <a href="https://wa.me/218934758359">WhatsApp</a> ·
+  
   Tripoli, Libya
 </p>
 
@@ -158,7 +157,6 @@ A fork of the open-source inventory management system. The original project is m
 | Channel | Details |
 |---------|---------|
 | Email | [ahmedalfarjani1998@gmail.com](mailto:ahmedalfarjani1998@gmail.com) |
-| WhatsApp | [+218 93 475 8359](https://wa.me/218934758359) |
 | Location | Tripoli, Libya |
 | GitHub | [@ahmedalfarjani](https://github.com/ahmedalfarjani) |
 
