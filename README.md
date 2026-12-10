@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  
-  Tripoli, Libya
+                   Tripoli, Libya
 </p>
 
 ---
